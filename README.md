@@ -19,8 +19,8 @@ You need Python 3.x installed on your system.
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/yourusername/sokoban-ai.git
-cd sokoban-ai
+git clone https://github.com/char-123717/Sokoban-game.git
+cd Sokoban-game
 ```
 
 ### 2. Install Dependencies
